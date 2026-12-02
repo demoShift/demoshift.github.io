@@ -228,7 +228,7 @@ button:focus-visible,
   gap: 0.65rem;
   margin-bottom: 1.15rem;
   color: var(--ink);
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Roboto Mono", monospace;
   font-size: clamp(1.15rem, 1.55vw, 1.45rem);
   font-weight: 700;
   letter-spacing: 0;
@@ -2017,20 +2017,6 @@ body.hero-in-view .page-toc {
   text-transform: uppercase;
 }
 
-.section-heading {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(1.6rem, 2.5vw, 2.25rem);
-  font-weight: 600;
-}
-
-.section-heading::before {
-  display: none;
-}
-
-.section-heading .paper-ref {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 0.5em;
-}
 
 .stats {
   display: grid;
