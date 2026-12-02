@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&amp;family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./static/css/bulma.min.css">
     <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="./static/css/index.css?v=20261202-forest">
+    <link rel="stylesheet" href="./static/css/index.css?v=20261202-reel-zw">
     <link rel="icon" type="image/svg+xml" href="./static/images/favicon.svg">
     <script defer src="./static/js/index.js?v=20261123-nolabels"></script>
 </head>
@@ -34,7 +34,10 @@
     </aside>
 
     <main id="top">
-        <section class="hero project-hero">
+        <section class="hero project-hero is-reel" id="hero">
+            <div class="hero-media" aria-hidden="true">
+                <video src="./static/videos/promo/hero-mosaic.mp4" poster="./static/images/hero-mosaic-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+            </div>
             <div class="hero-body">
                 <div class="container is-max-widescreen">
                     <div class="hero-copy">
@@ -44,16 +47,16 @@
                         </h1>
                         <div class="publication-authors" aria-label="Authors and affiliations">
                             <div class="author-list">
-                                <span class="author-entry">Minyoung Lee<sup>1,*</sup></span>
-                                <span class="author-entry">Zhanpeng Luo<sup>2</sup></span>
-                                <span class="author-entry">Jaehyeon Son<sup>3</sup></span>
-                                <span class="author-entry">Crimson Stambaugh<sup>4</sup></span>
-                                <span class="author-entry">Chuning Zhu<sup>4</sup></span>
-                                <span class="author-entry">Haoquan Fang<sup>5</sup></span>
-                                <span class="author-entry">Ranjay Krishna<sup>4</sup></span>
-                                <span class="author-entry">Zsolt Kira<sup>3</sup></span>
-                                <span class="author-entry">Junsuk Choe<sup>1,&dagger;</sup></span>
-                                <span class="author-entry">Jaemin Cho<sup>2,&dagger;</sup></span>
+                                <span class="author-entry"><a href="https://mymy-young.github.io/" target="_blank" rel="noopener">Minyoung Lee</a><sup>1,*</sup></span>
+                                <span class="author-entry"><a href="https://zhanpeng1202.github.io/" target="_blank" rel="noopener">Zhanpeng Luo</a><sup>2</sup></span>
+                                <span class="author-entry"><a href="https://jaehyeon-son.github.io/" target="_blank" rel="noopener">Jaehyeon Son</a><sup>3</sup></span>
+                                <span class="author-entry"><a href="https://www.linkedin.com/in/crimson-stambaugh/" target="_blank" rel="noopener">Crimson Stambaugh</a><sup>4</sup></span>
+                                <span class="author-entry"><a href="https://homes.cs.washington.edu/~zchuning/" target="_blank" rel="noopener">Chuning Zhu</a><sup>4</sup></span>
+                                <span class="author-entry"><a href="https://hq-fang.github.io/" target="_blank" rel="noopener">Haoquan Fang</a><sup>5</sup></span>
+                                <span class="author-entry"><a href="https://ranjaykrishna.com/index.html" target="_blank" rel="noopener">Ranjay Krishna</a><sup>4</sup></span>
+                                <span class="author-entry"><a href="https://faculty.cc.gatech.edu/~zk15/" target="_blank" rel="noopener">Zsolt Kira</a><sup>3</sup></span>
+                                <span class="author-entry"><a href="https://junsukchoe.github.io/" target="_blank" rel="noopener">Junsuk Choe</a><sup>1,&dagger;</sup></span>
+                                <span class="author-entry"><a href="https://j-min.io/" target="_blank" rel="noopener">Jaemin Cho</a><sup>2,&dagger;</sup></span>
                             </div>
                             <div class="affiliation-list" aria-label="Affiliations">
                                 <span><sup>1</sup>Sogang University</span>
@@ -69,16 +72,19 @@
                         </div>
                         <div class="publication-links" aria-label="Project links">
                             <!-- After the arXiv release, uncomment the next line and replace XXXX.XXXXX with the arXiv ID. -->
-                            <!-- <a class="project-link" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener">[arXiv]</a> -->
-                            <a class="project-link" href="https://github.com/MYMY-young/DemoShift-Bench" target="_blank" rel="noopener">[GitHub]</a>
+                            <!-- <a class="project-link" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> -->
+                            <a class="project-link" href="https://github.com/MYMY-young/DemoShift-Bench" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+                            <a class="project-link" href="#demo-shifts"><i class="fas fa-play" aria-hidden="true"></i>Examples</a>
                         </div>
                     </div>
                 </div>
             </div>
+            <a class="hero-scroll" href="#overview" aria-label="Scroll to the abstract"><i class="fas fa-chevron-down" aria-hidden="true"></i></a>
         </section>
 
         <section class="section motivation-section" id="overview">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Abstract</span>
                 <h2 class="section-heading">Evaluate ICL Policies &amp; Frontier VLMs on real-world human demonstration <span class="paper-ref">(Abstract)</span></h2>
                 <div class="motivation-panel">
                     <p>
@@ -87,13 +93,20 @@
                         Evaluating both ICL policies and frontier agentic vision-language model (VLM) policies on DemoShift-Bench reveals an average success drop of 12&ndash;14 percentage points under shifts and exposes three key limitations.
                     </p>
                 </div>
+                <div class="stats" aria-label="Benchmark at a glance">
+                    <div class="stat"><span class="stat-value">7</span><span class="stat-label">unseen RoboTwin tasks</span></div>
+                    <div class="stat"><span class="stat-value">5</span><span class="stat-label">shift axes</span></div>
+                    <div class="stat"><span class="stat-value">15</span><span class="stat-label">shift conditions</span></div>
+                    <div class="stat"><span class="stat-value">4</span><span class="stat-label">policies evaluated</span></div>
+                    <div class="stat"><span class="stat-value">12&ndash;14</span><span class="stat-label">%p average drop under shifts</span></div>
+                </div>
             </div>
         </section>
 
         <section class="section promo-section" aria-label="Overview video">
             <div class="container is-max-widescreen">
                 <div class="video-shell promo-video-shell">
-                    <video class="promo-video" src="./static/videos/promo/demoshift-promo-v2.mp4" autoplay muted loop playsinline preload="auto" data-promo-video aria-label="DemoShift-Bench overview video"></video>
+                    <video class="promo-video" src="./static/videos/promo/demoshift-promo-v3.mp4" autoplay muted loop playsinline preload="auto" data-promo-video aria-label="DemoShift-Bench overview video"></video>
                     <div class="video-controls promo-video-controls">
                         <button class="video-play-toggle" type="button" aria-label="Play video"></button>
                         <span class="video-time video-time-current">0:00</span>
@@ -106,6 +119,7 @@
 
         <section class="section demo-section" id="demo-shifts">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Benchmark</span>
                 <h2 class="section-heading">Demonstration Shifts. <span class="paper-ref">(Section 3.3)</span></h2>
                 <p class="section-description">
                     5 controlled shift axes in DemoShift-Bench <span class="paper-ref">(Section 3.3, Figure 2)</span>
@@ -216,6 +230,7 @@
 
         <section class="section motivation-section findings-section" id="findings">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Findings</span>
                 <h2 class="section-heading">Main Findings. <span class="paper-ref">(Section 4)</span></h2>
                 <div class="motivation-panel">
                     <p>
@@ -232,6 +247,7 @@
 
         <section class="section bench-section" id="benchmark">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Results</span>
                 <h2 class="section-heading">Performance Drop under Different Axes. <span class="paper-ref">(Section 4.1, Table 4)</span></h2>
                 <div class="bench-toolbar">
                     <div class="result-legend bench-legend" aria-label="Chart legend">
@@ -422,6 +438,7 @@
 
         <section class="section robotwin-section failure-section" id="failure-cases">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Analysis</span>
                 <h2 class="section-heading">Failure Cases Analysis. <span class="paper-ref">(Section 4.5, Appendix A)</span></h2>
 
                 <div class="robotwin-subsection">
@@ -508,7 +525,9 @@
              section, and uncomment the BibTeX link in the table of contents. -->
         <!-- <section class="section citation-section" id="citation" aria-label="BibTeX citation">
             <div class="container is-max-widescreen">
+                <span class="eyebrow">Citation</span>
                 <h2 class="section-heading">BibTeX.</h2>
+                <div class="bibtex-card"><button class="copy-btn" type="button" data-copy-bibtex>Copy</button>
                 <pre class="citation-bibtex"><code>@misc{lee2026demoshift,
   title = {DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?},
   author = {Lee, Minyoung and Luo, Zhanpeng and Son, Jaehyeon and Stambaugh, Crimson and Zhu, Chuning and Fang, Haoquan and Krishna, Ranjay and Kira, Zsolt and Choe, Junsuk and Cho, Jaemin},
@@ -517,7 +536,7 @@
   archivePrefix = {arXiv},
   primaryClass = {cs.RO},
   url = {https://arxiv.org/abs/XXXX.XXXXX}
-}</code></pre>
+}</code></pre></div>
             </div>
         </section> -->
     </main>
@@ -525,6 +544,19 @@
     <footer class="site-footer">
         <div class="container is-max-widescreen">Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?</div>
     </footer>
+    <script>
+        (() => {
+            const hero = document.getElementById("hero");
+            if (hero && "IntersectionObserver" in window) {
+                new IntersectionObserver(([e]) => document.body.classList.toggle("hero-in-view", e.isIntersecting),
+                                         { threshold: 0.25 }).observe(hero);
+            }
+            document.querySelectorAll("[data-copy-bibtex]").forEach((b) => b.addEventListener("click", () => {
+                const code = b.parentElement.querySelector("code");
+                navigator.clipboard.writeText(code.textContent).then(() => { b.textContent = "Copied"; setTimeout(() => { b.textContent = "Copy"; }, 1500); }, () => {});
+            }));
+        })();
+    </script>
 </body>
 
 </html>
