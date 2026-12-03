@@ -54,12 +54,12 @@ const shiftFilmStages = [
     },
     {
         duration: 20500,
-        title: "When execution speed is constrained",
+        title: "When the instruction asks for a different speed",
         copy: "The video stays fixed; the instruction asks for 2x or 0.5x execution speed and states the target duration.",
     },
     {
         duration: 19000,
-        title: "When a task constraint is requested",
+        title: "When the instruction adds a specification",
         copy: "The video stays fixed; the instruction adds a requirement: repeat the task, do not touch other objects, or use a given arm.",
     },
     {
