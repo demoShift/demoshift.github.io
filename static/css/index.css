@@ -2119,3 +2119,6 @@ body.hero-in-view .page-toc {
 .icl-film:has(#shift-tab-constraint.is-active) { --axis-fg: #B3445A; }
 .icl-film:has(#shift-tab-conflict.is-active)   { --axis-fg: #2E8A5B; }
 .icl-film .icl-film-timeline-fill { background: var(--axis-fg, var(--accent)); }
+
+.icl-film-chapter[id^="shift-tab-"] { font-size: 0.92rem; }
+@media screen and (max-width: 768px) { .icl-film-chapter[id^="shift-tab-"] { font-size: 0.78rem; } }
