@@ -2088,3 +2088,34 @@ body.hero-in-view .page-toc {
 .publication-authors a:hover {
   border-bottom-color: currentColor;
 }
+
+/* ---- Shift axis colors, matching the paper figures ---- */
+#shift-tab-view       { --axis-fg: #C2602A; --axis-bg: #FBE6D9; }
+#shift-tab-distractor { --axis-fg: #2F65B0; --axis-bg: #E3ECF8; }
+#shift-tab-speed      { --axis-fg: #A87A00; --axis-bg: #FFF1CE; }
+#shift-tab-constraint { --axis-fg: #B3445A; --axis-bg: #F9E4E7; }
+#shift-tab-conflict   { --axis-fg: #2E8A5B; --axis-bg: #E1F2E9; }
+
+.icl-film-chapter[id^="shift-tab-"] {
+  color: var(--axis-fg);
+  border-color: color-mix(in srgb, var(--axis-fg) 35%, transparent);
+}
+
+.icl-film-chapter[id^="shift-tab-"]:hover {
+  background: var(--axis-bg);
+  border-color: var(--axis-fg);
+  color: var(--axis-fg);
+}
+
+.icl-film-chapter[id^="shift-tab-"].is-active {
+  background: var(--axis-fg);
+  border-color: var(--axis-fg);
+  color: #fff;
+}
+
+.icl-film:has(#shift-tab-view.is-active)       { --axis-fg: #C2602A; }
+.icl-film:has(#shift-tab-distractor.is-active) { --axis-fg: #2F65B0; }
+.icl-film:has(#shift-tab-speed.is-active)      { --axis-fg: #A87A00; }
+.icl-film:has(#shift-tab-constraint.is-active) { --axis-fg: #B3445A; }
+.icl-film:has(#shift-tab-conflict.is-active)   { --axis-fg: #2E8A5B; }
+.icl-film .icl-film-timeline-fill { background: var(--axis-fg, var(--accent)); }
