@@ -2122,3 +2122,6 @@ body.hero-in-view .page-toc {
 
 .icl-film-chapter[id^="shift-tab-"] { font-size: 0.92rem; }
 @media screen and (max-width: 768px) { .icl-film-chapter[id^="shift-tab-"] { font-size: 0.78rem; } }
+
+.shift-clip-role--view { background: #C2602A; }
+.shift-panel--view .shift-clip:not(.shift-clip--lead) .shift-clip-role.shift-clip-role--view { display: inline-block; }

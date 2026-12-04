@@ -44,27 +44,27 @@ const setupTableOfContents = () => {
 const shiftFilmStages = [
     {
         duration: 11500,
-        title: "When viewpoint's not perfectly aligned",
+        title: "What if a user demonstrates a task from an unseen viewpoint?",
         copy: "The same demonstration is re-recorded from a top view, a close or distant third-person view, and a moving handheld camera.",
     },
     {
         duration: 11500,
-        title: "When ambiguity arises",
+        title: "What if other objects appear in the demo or the robot's scene?",
         copy: "Distractors appear in the demonstration, or other objects and look-alike instances are added to the robot's scene.",
     },
     {
         duration: 20500,
-        title: "When the instruction asks for a different speed",
+        title: "What if a user asks the robot to go faster or slower?",
         copy: "The video stays fixed; the instruction asks for 2x or 0.5x execution speed and states the target duration.",
     },
     {
         duration: 19000,
-        title: "When the instruction adds a specification",
+        title: "What if a user adds a request on how to do the task?",
         copy: "The video stays fixed; the instruction adds a requirement: repeat the task, do not touch other objects, or use a given arm.",
     },
     {
         duration: 15000,
-        title: "When the video and the text conflict",
+        title: "What if the video and the text instruction disagree?",
         copy: "We pair the task with a random demonstration from another task (Random Video) or a random instruction from another task (Random Instruction). The prompt tells the policy to ignore the random one.",
     },
 ];
