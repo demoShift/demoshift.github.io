@@ -45,7 +45,7 @@ const shiftFilmStages = [
     {
         duration: 11500,
         title: "What if a user demonstrates a task from an unseen viewpoint?",
-        copy: "The same demonstration is re-recorded from a top view, a close or distant third-person view, and a moving handheld camera.",
+        copy: "The egocentric demonstration is replaced with recordings of the same task from four other camera placements: a top view, a close or distant third-person view, and a moving handheld camera.",
     },
     {
         duration: 11500,
